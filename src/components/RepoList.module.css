@@ -1,0 +1,46 @@
+.repoList {
+  padding: 1rem;
+}
+
+.title {
+  margin-bottom: 0.5rem;
+}
+
+.repoCard {
+  border: 1px solid #eee;
+  padding: 0.6rem;
+  margin-bottom: 0.6rem;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.repoLink {
+  font-weight: 600;
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.description {
+  color: #444;
+  font-size: 0.95rem;
+  margin: 0.25rem 0;
+}
+
+.meta {
+  display: flex;
+  gap: 0.6rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.stars {
+  color: #f5a623;
+}
+
+.lang {
+  color: #333;
+}
+
+.loading {
+  color: #666;
+}
